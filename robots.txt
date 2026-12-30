@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ckgiri.github.io/sitemap.xml
+Sitemap: https://ckgiri.github.io/known-ai-bots/sitemap.xml
