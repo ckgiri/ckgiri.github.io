@@ -39,6 +39,7 @@ const demos = {
   'Privacy, AI and search': [
     ['AI-Knows-My-Password', 'Find passwords saved by AI coding tools'],
     ['delete-my-data-india', 'Ask Indian companies to delete your data'],
+    ['awesome-dpdp', 'DPDP Act overview, FAQ and 102 searchable links'],
     ['consentbar', "Consent banner for India's DPDP Act and GDPR"],
     ['known-ai-bots', 'List of AI crawlers and how to block them'],
     ['aidisclose', 'Label AI-generated content and check images'],
@@ -67,7 +68,6 @@ const guides = {
     ['dpdp-checklist', 'DPDP checklist for small businesses'],
     ['dpdp-for-ecommerce', 'DPDP for online stores'],
     ['dpdp-developer-guide', 'DPDP for developers'],
-    ['awesome-dpdp', 'DPDP laws, guides, court cases and tools'],
     ['breach72', 'How to report a data breach in India'],
     ['labour-laws-india', 'Salary, notice, PF and leave rights in India'],
   ],
