@@ -93,24 +93,175 @@ const guides = {
     ['incident-report-templates', 'Incident report templates'],
     ['cron-mistakes', '20 cron job mistakes and fixes'],
     ['caching-mistakes', '20 caching mistakes and fixes'],
+    ['ship10x', '30 ways to ship faster with AI'],
+    ['md-files/md-files', 'Every .md file a repository needs, with templates'],
+  ],
+  'Website text files': [
+    ['adstxt/ads.txt', 'Guide to ads.txt, app-ads.txt and sellers.json'],
+    ['humnstxt/humans.txt', 'Guide to humans.txt'],
+    ['security-txt/security.txt', 'Guide to security.txt'],
+  ],
+};
+
+// [GitHub repository, what it does]. Write owner/name when the owner is not ckgiri.
+const projects = {
+  'Apps and websites': [
+    ['hostwall/hostwall', 'Free firewall for your website'],
+    ['bucketfox/bucketfox', 'Browse files on S3, Azure, Google Cloud, SFTP and FTP'],
+    ['pingfirehq/pingfire', 'Self-hosted uptime monitoring'],
+    ['jsonpilot/jsonpilot', 'Check, format, repair and convert JSON'],
+    ['smtpchecker', 'Test an SMTP server and email DNS records'],
+    ['httpaudit/httpaudit', 'Website security check, graded A+ to F'],
+    ['headerschecker/headerschecker', 'Check the security headers of a website'],
+    ['shrinkr-web', 'Online image compressor and resizer'],
+    ['magemailer/magento-2-smtp', 'SMTP and email log for Magento 2'],
+  ],
+  'AI crawlers and bots': [
+    ['ai-bots-db/ai-bots-db', 'Open database of AI crawlers and bots'],
+    ['ai-bot-guard/ai-bot-guard', 'Decide which AI bots can visit your website'],
+    ['botlens/botlens', 'See which AI crawlers visit your site'],
+    ['botlens-action', 'GitHub Action that checks robots.txt changes'],
+    ['botfence', 'Choose which bots can read your site'],
+    ['noaibot', 'Block 200+ AI bots'],
+    ['aicrawlers', 'List of AI crawlers with blocking rules'],
+    ['isaibot', 'Check if a user agent is an AI bot'],
+    ['trustbot', 'Verify that a bot is real'],
+    ['trustbot-ishuman', 'Score how likely a visitor is human'],
+    ['trustbot-lists', 'Known bots and their official IP ranges'],
+    ['trustbot-sign', "Sign your own bot's requests"],
+    ['user-agents-txt/user-agents.txt', 'Plain-text lists of bot user agents'],
+    ['robots-dot-txt/robots.txt', 'Check, test and generate robots.txt'],
+    ['llms-dot-txt/llms-txt', 'Generate and validate llms.txt'],
+  ],
+  'Privacy and personal data': [
+    ['dpdpjs/dpdp.js', "Consent banner for India's DPDP Act, with proof on your server"],
+    ['dpdp-india/dpdp-india', 'Find and mask Aadhaar, PAN, phone and UPI in text'],
+    ['dpdp-scanner', 'Find personal data in code and database schemas'],
+    ['react-consent-bar', 'DPDP and GDPR consent for React'],
+    ['next-consent-bar', 'DPDP and GDPR consent for Next.js'],
+    ['crumbr', 'Find every cookie your site sets'],
+    ['befog', 'Hide personal data in text, logs and AI prompts'],
+    ['invisbl', 'Mask API keys, passwords and card numbers'],
+    ['untrack', 'Remove tracking parameters from URLs'],
+  ],
+  'Security and login': [
+    ['guessable', 'Rate how easy a password is to guess'],
+    ['jwtly', 'Sign and verify JWTs, rotate refresh tokens'],
+    ['refreshonce', 'Renew an expired login once and retry requests'],
+    ['crumbjar', 'Type-safe cookies for browsers and servers'],
+    ['upload-magic', 'Detect fake and dangerous file uploads'],
+    ['ssrf-safe', 'Fetch URLs safely from servers and AI agents'],
+    ['shellsafe', 'Check shell commands before an AI agent runs them'],
+    ['safemd', 'Make AI-generated Markdown safe to show'],
+    ['freshgate', 'Block npm packages published too recently'],
+    ['ssldays', 'Days left on SSL certificates'],
+    ['trueip', 'Real client IP address behind proxies'],
+    ['realaddr', 'Real client IP for Next.js, Hono, Express and Workers'],
+    ['ip-ranges/cloud-ip-ranges', 'Official IP ranges of cloud providers'],
+  ],
+  'Images and files': [
+    ['html2shot/html2shot', 'Screenshot any HTML element'],
+    ['shrinkr', 'Resize, compress and convert images in the browser'],
+    ['squishfly', 'Compress images to a target size before upload'],
+    ['heicly', 'Convert HEIC photos to JPEG, PNG or WebP'],
+    ['heicify', 'Convert HEIC photos and keep their colors'],
+    ['exifless', 'Remove location and other metadata from photos'],
+    ['blurly', 'Blurred image placeholders'],
+    ['avatarly', 'SVG avatars from names or emails'],
+    ['favikon', 'Every favicon size from one logo'],
+    ['react-favikon', 'Live favicon badges for React'],
+    ['qrmake', 'Generate QR codes'],
+    ['xlsxport', 'Export JSON to Excel files'],
+    ['docxtext', 'Get the text out of Word files'],
+  ],
+  'Text, email and data': [
+    ['unclutter', 'Extract the main article from a web page'],
+    ['textalike', 'Score how similar two texts are'],
+    ['similarly', 'Fuzzy matching with 9 algorithms'],
+    ['plurly', 'Plural and singular English words'],
+    ['loremly/loremly', 'Lorem ipsum text and placeholder images'],
+    ['mdmatter', 'Read and write Markdown front matter'],
+    ['jsonchecker', 'JSON errors with plain-English fixes'],
+    ['yamlchecker', 'YAML errors with plain-English fixes'],
+    ['inboxok', 'Fast email validation with typo suggestions'],
+    ['validmail', 'Server-side email validation with DNS checks'],
+    ['humanbytes', 'Convert bytes to readable sizes and back'],
+    ['durationly', 'Parse and format durations such as 2h 30m'],
+    ['pivotr', 'Pivot tables for arrays of objects'],
+    ['intlkit/countries', 'Country codes, names, flags and dial codes'],
+    ['intlkit/intlkit', 'Phone number toolkit, in early development'],
+  ],
+  'Website building': [
+    ['pagetour', 'Guided tour of a web page'],
+    ['dismissible', 'Close popups on Escape, outside clicks and Back'],
+    ['scrollock', 'Stop the page scrolling behind a modal'],
+    ['scrollkeep', 'Return people to their place in long lists'],
+    ['hotkeyed', 'Keyboard shortcuts for web apps'],
+    ['freshtab', 'Reload old browser tabs after a deploy'],
+    ['codelightjs/codelight.js', 'Syntax highlighting for live code'],
+    ['fontfly', 'Host Google Fonts on your own site'],
+    ['alttext', 'Find images with missing or poor alt text'],
+    ['hreflang', 'Create and check hreflang links'],
+    ['deadroute', 'Find broken internal links and unreachable pages'],
+    ['inpspy', 'Find what makes clicks slow'],
+    ['web-manifest/webmanifest', 'Check and generate web app manifests'],
+  ],
+  'Requests, caching and webhooks': [
+    ['retrycall', 'Retry async functions, with timeouts'],
+    ['againly', 'Retry failed operations with backoff'],
+    ['calmfn', 'Debounce and throttle'],
+    ['cachefor', 'In-memory cache with times such as 5m'],
+    ['twiceless', 'Stop the same request from running twice'],
+    ['hookseal', 'Verify webhook signatures'],
+    ['hooksend', 'Send webhooks reliably'],
+    ['fourohfour', 'HTTP status codes and error responses'],
+    ['anyhash', 'Stable hashes for any JavaScript value'],
+    ['stablify', 'JSON with sorted keys'],
+    ['dittoly', 'Deep equality and diffs'],
+  ],
+  'Command line and code quality': [
+    ['depsize/depsize', 'Find what makes node_modules so big'],
+    ['diffbrief', 'Know what to read first in a large pull request'],
+    ['reusefirst', 'Catch new code that copies an existing helper'],
+    ['snipfly', 'Keep code examples in docs up to date'],
+    ['namepilot', 'Find a project name that is free everywhere'],
+    ['freezetime', 'Stop the date in JavaScript tests'],
+    ['tickbar', 'Progress bars for the command line'],
+    ['quizzo', 'Interactive command line prompts'],
+    ['termwrap', 'Wrap and align terminal text'],
+    ['treestop', 'Stop a process and wait until its children are gone'],
+    ['endtree', 'Kill a process and all its children'],
+  ],
+};
+
+// Sold on Amazon Kindle. Each repository describes one book.
+const books = {
+  'Leadership, careers and money': [
+    ['books', 'All books by CK Giri'],
+    ['chase-boring-wealth', 'Chase Boring Wealth'],
+    ['ship-ugly-first', 'Ship Ugly First'],
+    ['the-cost-of-clever', 'The Cost of Clever'],
+    ['the-cto-mindset', 'The CTO Mindset'],
+    ['the-quiet-moat', 'The Quiet Moat'],
+    ['the-ugly-mindset', 'The Ugly Mindset'],
   ],
 };
 
 const flat = (lists) => Object.values(lists).flat();
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const demoUrl = (name) => `${SITE}${name}/`;
-const repoUrl = (name) => `https://github.com/ckgiri/${name}`;
+const repoUrl = (name) => `https://github.com/${name.includes('/') ? name : `ckgiri/${name}`}`;
 
 const title = 'Free browser tools and guides by CK Giri';
-const description = `${flat(demos).length} free, open-source tools to try in your browser, and ${flat(guides).length} plain-English guides on privacy, AI, Shopify, Magento, cloud and technology careers.`;
+const description = `${flat(demos).length} free, open-source tools to try in your browser, and ${flat(guides).length} guides on privacy, AI, Shopify, Magento and technology careers, and ${flat(projects).length} more open-source projects.`;
 
-const groups = (lists, url) =>
+const groups = (lists, url, label = (id) => esc(id.split('/').pop())) =>
   Object.entries(lists)
     .map(
       ([name, items]) => `      <section>
         <h3>${esc(name)}</h3>
         <ul>
-${items.map(([id, text]) => `          <li><a href="${url(id)}">${esc(text)}</a> <span>${esc(id)}</span></li>`).join('\n')}
+${items.map(([id, text]) => `          <li><a href="${url(id)}">${esc(text)}</a> <span>${label(id)}</span></li>`).join('\n')}
         </ul>
       </section>`,
     )
@@ -176,18 +327,24 @@ footer { padding-top: 2rem; padding-bottom: 4rem; color: var(--soft); }
 <body>
 <header>
   <h1>Free browser tools and guides</h1>
-  <p>Made by <a href="https://ckgiri.com">CK Giri</a>. Everything here is free and the source is on <a href="https://github.com/ckgiri">GitHub</a>.</p>
+  <p>Made by <a href="https://ckgiri.com">CK Giri</a>. The tools and guides are free and the source is on <a href="https://github.com/ckgiri">GitHub</a>.</p>
 </header>
 <main>
   <h2 id="tools">Try in your browser</h2>
   <p>${flat(demos).length} live pages. Nothing to install.</p>
-${groups(demos, demoUrl)}
+${groups(demos, demoUrl, (id) => `<a href="${repoUrl(id)}">${esc(id)}</a>`)}
   <h2 id="guides">Read on GitHub</h2>
   <p>${flat(guides).length} guides and checklists in plain English.</p>
 ${groups(guides, repoUrl)}
+  <h2 id="projects">More open-source projects</h2>
+  <p>${flat(projects).length} apps, JavaScript packages and command line tools.</p>
+${groups(projects, repoUrl)}
+  <h2 id="books">Books</h2>
+  <p>Written by CK Giri and sold on Amazon Kindle.</p>
+${groups(books, repoUrl)}
 </main>
 <footer>
-  <p>More JavaScript packages: <a href="https://github.com/ckgiri?tab=repositories">all repositories</a> and <a href="https://www.npmjs.com/~ckgiri">npm</a>.</p>
+  <p>Also on <a href="https://github.com/ckgiri?tab=repositories">GitHub</a> and <a href="https://www.npmjs.com/~ckgiri">npm</a>.</p>
 </footer>
 </body>
 </html>
@@ -206,4 +363,4 @@ ${pages.map((url) => `  <url><loc>${url}</loc>${url === SITE ? `<lastmod>${UPDAT
 
 // Only the robots.txt at the root of the site counts, so it also names the sitemaps of known-ai-bots and HumanEngineOptimization.
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\nSitemap: ${demoUrl('known-ai-bots')}sitemap.xml\nSitemap: ${demoUrl('HumanEngineOptimization')}sitemap.xml\n`);
-console.log(`${pages.length} pages in the sitemap, ${flat(guides).length} guides`);
+console.log(`${pages.length} pages in the sitemap, ${flat(guides).length} guides, ${flat(projects).length} projects`);
