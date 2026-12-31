@@ -2,7 +2,7 @@
 import { writeFileSync } from 'node:fs';
 
 const SITE = 'https://ckgiri.github.io/';
-const UPDATED = '2026-12-30'; // Change this when the hub page changes.
+const UPDATED = '2027-01-01'; // Change this when the hub page changes.
 
 // [folder on this site, what it does]
 const demos = {
@@ -44,6 +44,9 @@ const demos = {
     ['aidisclose', 'Label AI-generated content and check images'],
     ['socialcard', 'Create share images for a static site'],
     ['cto-resources', 'Articles, books and templates for CTOs'],
+  ],
+  'Health': [
+    ['HumanEngineOptimization', '60 simple health habits with real evidence'],
   ],
 };
 
@@ -200,6 +203,6 @@ ${pages.map((url) => `  <url><loc>${url}</loc>${url === SITE ? `<lastmod>${UPDAT
 `,
 );
 
-// Only the robots.txt at the root of the site counts, so it also names the sitemap of known-ai-bots.
-writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\nSitemap: ${demoUrl('known-ai-bots')}sitemap.xml\n`);
+// Only the robots.txt at the root of the site counts, so it also names the sitemaps of known-ai-bots and HumanEngineOptimization.
+writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\nSitemap: ${demoUrl('known-ai-bots')}sitemap.xml\nSitemap: ${demoUrl('HumanEngineOptimization')}sitemap.xml\n`);
 console.log(`${pages.length} pages in the sitemap, ${flat(guides).length} guides`);
