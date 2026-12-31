@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://ckgiri.github.io/sitemap.xml
 Sitemap: https://ckgiri.github.io/known-ai-bots/sitemap.xml
 Sitemap: https://ckgiri.github.io/HumanEngineOptimization/sitemap.xml
+Sitemap: https://ckgiri.github.io/Awesome-GEO/sitemap.xml

@@ -41,6 +41,7 @@ const demos = {
     ['delete-my-data-india', 'Ask Indian companies to delete your data'],
     ['awesome-dpdp', 'DPDP Act overview, FAQ and 102 searchable links'],
     ['consentbar', "Consent banner for India's DPDP Act and GDPR"],
+    ['Awesome-GEO', 'Generative Engine Optimization guide: get cited by ChatGPT and Google AI'],
     ['known-ai-bots', 'List of AI crawlers and how to block them'],
     ['aidisclose', 'Label AI-generated content and check images'],
     ['socialcard', 'Create share images for a static site'],
@@ -361,6 +362,6 @@ ${pages.map((url) => `  <url><loc>${url}</loc>${url === SITE ? `<lastmod>${UPDAT
 `,
 );
 
-// Only the robots.txt at the root of the site counts, so it also names the sitemaps of known-ai-bots and HumanEngineOptimization.
-writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\nSitemap: ${demoUrl('known-ai-bots')}sitemap.xml\nSitemap: ${demoUrl('HumanEngineOptimization')}sitemap.xml\n`);
+// Only the robots.txt at the root of the site counts, so it also names the sitemaps of known-ai-bots, HumanEngineOptimization and Awesome-GEO.
+writeFileSync('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\nSitemap: ${demoUrl('known-ai-bots')}sitemap.xml\nSitemap: ${demoUrl('HumanEngineOptimization')}sitemap.xml\nSitemap: ${demoUrl('Awesome-GEO')}sitemap.xml\n`);
 console.log(`${pages.length} pages in the sitemap, ${flat(guides).length} guides, ${flat(projects).length} projects`);
