@@ -47,7 +47,7 @@ const demos = {
     ['cto-resources', 'Articles, books and templates for CTOs'],
   ],
   'Health': [
-    ['HumanEngineOptimization', '60 simple health habits with real evidence'],
+    ['HumanEngineOptimization', 'Simple health habits with real evidence'],
   ],
 };
 
